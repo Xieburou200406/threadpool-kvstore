@@ -1,0 +1,75 @@
+# 构建产物 / 目标文件
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.so.*
+*.dylib
+*.dll
+*.exe
+*.out
+
+# 本仓库可执行文件（常见名称）
+/threadpool/demo
+/threadpool/main
+/threadpool/quick_test
+/threadpool/smoke_test
+/threadpool/stress_test
+/threadpool/stress_test_asan
+/threadpool/memleak_test
+/threadpool/memleak_test_asan
+/threadpool/thrdpool_gtest
+/threadpool/taskqueue_test
+/kvstore/kvstore
+/kvstore/bench
+/kvstore/testcase
+/kvstore/kvs_hash
+
+# 日志与运行时文件
+*.log
+*.dump
+kvstore.log
+kvstore.dump
+core
+core.*
+vgcore.*
+
+# ASan /  sanitizer / 调试临时
+asan_*.log
+*.asan
+*.tsan
+*.ubsan
+*.gcda
+*.gcno
+*.gcov
+*.dSYM/
+compile_commands.json
+
+# 构建目录与依赖缓存
+build/
+Build/
+cmake-build-*/
+deps/
+threadpool/deps/
+
+# IDE / 编辑器
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.sdf
+*.opensdf
+*~
+*.swp
+*.swo
+
+# 系统杂项
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 本地压测大图可自行决定是否提交；默认忽略临时导出
+docs/bench/*.tmp
+docs/bench/*~
